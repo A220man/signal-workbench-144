@@ -1,2 +1,8 @@
-# signal-workbench-144
-Ryan Vo | Skills, prompts, and scripts used to build and reproduce Gemini model demos
+# signal-workbench-144 — Ryan Vo
+
+Current version: `1.0.0`.
+
+> Work in progress. This checkpoint may be incomplete or fail tests. See PLAN.md and STATUS.md before use.
+
+
+Maintainer: Ryan Vo <ryandtvo@gmail.com>
